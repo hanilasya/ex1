@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<users>
+
+    <user>
+        <email>admin@gmail.com</email>
+        <password>admin123</password>
+    </user>
+
+    <user>
+        <email>user@gmail.com</email>
+        <password>user1234</password>
+    </user>
+
+</users>
